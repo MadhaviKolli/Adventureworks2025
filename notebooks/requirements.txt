@@ -1,0 +1,5 @@
+pandas
+Matplotlib
+jupyter
+sqlalchemy
+pyodbc
